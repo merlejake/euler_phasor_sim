@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "euler-phasor-sim"
+version = "0.1.0"
+description = "First-principles complex plane rotation, Euler's formula, and unitary norm preservation."
+authors = [{ name = "Jacob Merle Sikkenga" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
