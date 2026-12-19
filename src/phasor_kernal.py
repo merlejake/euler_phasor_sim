@@ -1,4 +1,5 @@
 import math
+import sys
 def euler_phasor(theta:float ,r:float = 1.0):
     cos_theta = r * math.cos(theta)
     sin_theta = r * math.sin(theta)
@@ -19,7 +20,7 @@ def phasor_superposition(amplitudes: list[float],phases: list[float]):
     if len(phases) == 0 or len(amplitudes) == 0:
         raise ValueError(f"one or more lists found empty")
     if len(amplitudes)!= len(phases):
-        raise ValueError(f"lists are no equal lengths")
+        raise ValueError(f"lists are not equal lengths")
 
     for i in range(len(phases)):
         if amplitudes[i] <0:
@@ -39,5 +40,16 @@ def phasor_superposition(amplitudes: list[float],phases: list[float]):
 
     return {"components": components , "z_total": z_total, "magnitude": magnitude_ztotal, "intensity":intensity_ztotal, "phase_rad": phase_radians}
 
-def root_of_unity_sum():
+def two_wave_interference(a1:float|int,a2:float|int,delta_phi:float|int):
+    if a1 < 0 or a2 < 0:
+        raise ValueError(f"input value is negative")
     
+    return math.sqrt(max(0.0,(a1**2)+(a2**2)+(2*a1*a2)*math.cos(delta_phi)))
+
+    
+if __name__ == "__main__":
+
+
+
+
+    print(root_of_unity_sum(-1.0, 4.5, 1.23))
