@@ -1,10 +1,9 @@
 import math
-import sys
 def euler_phasor(theta:float ,r:float = 1.0):
     cos_theta = r * math.cos(theta)
     sin_theta = r * math.sin(theta)
 
-    return math.complex(cos_theta,sin_theta)
+    return complex(cos_theta,sin_theta)
 
 def rotate_vector_2d(x: float,y: float, theta: float):
     real_float = (math.sqrt(x) * math.cos(theta)) + ((math.sqrt(y)*-1) * math.sin(theta))
