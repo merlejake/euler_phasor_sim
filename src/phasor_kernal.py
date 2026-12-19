@@ -46,10 +46,4 @@ def two_wave_interference(a1:float|int,a2:float|int,delta_phi:float|int):
     
     return math.sqrt(max(0.0,(a1**2)+(a2**2)+(2*a1*a2)*math.cos(delta_phi)))
 
-    
-if __name__ == "__main__":
 
-
-
-
-    print(root_of_unity_sum(-1.0, 4.5, 1.23))
